@@ -1,7 +1,7 @@
 # Image-driven Three.js reconstruction
 
-The miner writes its first draft with the newest supported model through the competition witness and refines it round by round
-against the prompt image, finishing with a tilt that matches the elevation the photo was taken from.
+The miner writes its first draft with the newest supported model, rebuilds it in full over the early rounds and then switches
+to small gated patches against the prompt image, finishing with a tilt that matches the elevation the photo was taken from.
 When the photo shows a low object from above, the chosen module is pitched toward the camera before it is handed back
 (renders only, no model calls; `miner404/tilt.py`).
 
